@@ -1,0 +1,53 @@
+{
+  "format": "kentei-question-set",
+  "formatVersion": 1,
+  "id": "sample",
+  "title": "見本の問題セット",
+  "description": "形式を確かめるための見本",
+  "version": "1",
+  "exam": {
+    "timeLimitMinutes": 5,
+    "questionCount": 3,
+    "passingPercent": 70,
+    "scoring": "partial"
+  },
+  "genres": [
+    { "name": "計算", "examCount": 2 },
+    { "name": "プログラミング", "examCount": 1 }
+  ],
+  "questions": [
+    {
+      "id": "calc-1",
+      "genre": "計算",
+      "text": "7 × 8 の答えはどれですか。",
+      "choices": ["54", "56", "63", "64"],
+      "answers": [2],
+      "explanation": "7 × 8 = 56 です。"
+    },
+    {
+      "id": "calc-2",
+      "genre": "計算",
+      "text": "素数をすべて選んでください。",
+      "choices": [
+        { "text": "2", "explanation": "偶数でただ1つの素数です。" },
+        { "text": "9", "explanation": "3で割り切れます。" },
+        { "text": "11", "explanation": "1と11でしか割り切れません。" },
+        { "text": "15", "explanation": "3と5で割り切れます。" }
+      ],
+      "answers": [1, 3],
+      "explanation": "素数は、1とその数自身でしか割り切れない2以上の整数です。"
+    },
+    {
+      "id": "code-1",
+      "genre": "プログラミング",
+      "text": "次のコードの出力はどれですか。\n```python\nprint(\"a\" * 3)\n```",
+      "choices": [
+        { "text": "`aaa`", "explanation": "文字列に整数を掛けると、その回数だけ繰り返します。" },
+        { "text": "`a3`", "explanation": "連結ではありません。" },
+        { "text": "エラーになる", "explanation": "文字列と整数の掛け算はできます。" }
+      ],
+      "answers": [1],
+      "source": "Python公式チュートリアル 3.1.2"
+    }
+  ]
+}
